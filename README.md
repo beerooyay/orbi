@@ -2,9 +2,9 @@
 
 ## introduction
 
-orbihex is a revolutionary framework for cross-linguistic semantic analysis using geometric compression dynamics. we introduce semantic mass as a quantitative measure that reveals fundamental differences between writing systems and language families.
+orbihex is an attempt at a novel framework for cross-linguistic semantic analysis using geometric compression dynamics. we introduce semantic mass as a quantitative measure that reveals fundamental differences between writing systems and language families.
 
-## groundbreaking results
+## results
 
 ### writing system complexity hypothesis
 - alphabetic systems: 0.511 ± 0.041 semantic mass
@@ -202,9 +202,6 @@ print(f"found {len(results)} semantically related words")
 ### theoretical framework
 - rouyea, b., & bourgeois, c. (2024). semantic mass as a quantitative measure of logographic language structure. journal of computational linguistics.
 
-### related research
-- perfetti, c. a. (2007). reading ability: lexical quality to comprehension. scientific studies of reading, 11(4), 357-383.
-
 ## technical specifications
 
 ### compression performance
@@ -238,9 +235,3 @@ print(f"found {len(results)} semantically related words")
 - multilingual language models
 - semantic similarity metrics
 - phylogenetic analysis tools
-
-## contact
-
-for questions about the orbihex framework, semantic mass methodology, or cross-linguistic analysis, please refer to the accompanying research paper and source code documentation.
-
-this framework represents the first successful application of geometric compression theory to cross-linguistic semantic analysis, opening new frontiers in quantitative linguistics and cognitive science.
